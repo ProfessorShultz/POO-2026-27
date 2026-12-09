@@ -9,6 +9,8 @@ public class Espaco
     
     public List<Equipamento> ListaE { get; set;}
 
+    
+
 
 
     // Construtor
@@ -40,6 +42,7 @@ public class Espaco
 
     public void adicionarEquipamento ()
     {
+
         
     }
 
@@ -48,3 +51,6 @@ public class Espaco
         
     }
 }
+
+
+

@@ -26,6 +26,8 @@ public class Sistema
         novo.Id = Utilizadores.Count > 0 ? Utilizadores.Max(u => u.Id) + 1 : 1;
         Utilizadores.Add(novo);
     }
+    
+    
 
     public Utilizador Autenticar(string email, string password)
     {
@@ -35,6 +37,10 @@ public class Sistema
 
         return user;
     }
+
+    
+
+    
 
     public void AdicionarEspaco(Espaco espaco)
     {
