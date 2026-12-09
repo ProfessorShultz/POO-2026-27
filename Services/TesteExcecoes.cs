@@ -19,7 +19,7 @@ public static class TesteExcecoes
         try { sistema.Autenticar("pessoa@mail.pt", "errada"); }
         catch (UnauthorizedAccessException ex) { Console.WriteLine("[Login] " + ex.Message); }
 
-        sistema.Autenticar("ana@mail.pt", "1234"); // login correto
+        sistema.Autenticar("pessoa@mail.pt", "1234"); // login correto
 
         // 2) Espaço inexistente
         try
