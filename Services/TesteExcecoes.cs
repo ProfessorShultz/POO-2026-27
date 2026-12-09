@@ -3,7 +3,7 @@ public static class TesteExcecoes
     public static void Executar()
     {
         var sistema = new Sistema();
-        sistema.RegistarUtilizador(new Utilizador(0, "Ana", "ana@mail.pt", "1234", Perfil.UTILIZADOR_NORMAL));
+        sistema.RegistarUtilizador(new Utilizador(0, "pessoa", "pessoa@mail.pt", "1234", Perfil.UTILIZADOR_NORMAL));
         sistema.AdicionarEspaco(new Espaco(0, "Sala 1", "Sala de aula", "Piso 1", 30, EstadoEspaco.DISPONIVEL));
 
         // 5) Reserva sem autenticação
@@ -16,7 +16,7 @@ public static class TesteExcecoes
         catch (UnauthorizedAccessException ex) { Console.WriteLine("[Sem autenticação] " + ex.Message); }
 
         // 1) Login inválido
-        try { sistema.Autenticar("ana@mail.pt", "errada"); }
+        try { sistema.Autenticar("pessoa@mail.pt", "errada"); }
         catch (UnauthorizedAccessException ex) { Console.WriteLine("[Login] " + ex.Message); }
 
         sistema.Autenticar("ana@mail.pt", "1234"); // login correto
